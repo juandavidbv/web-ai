@@ -1,0 +1,267 @@
+<!-- extender layout -->
+{% extends 'pagina/layout.html' %}
+<!-- da el nombre a la pestaña de la paginaactual -->
+{% block title %} PAGINA 1 {% endblock %}
+
+{% block contenido %}
+
+    {% include 'pagina/estilos/menu_ppal.html'  %} <!--para el menu-->
+
+    {% include 'pagina/estilos/pagina_1.html'  %}<!--css de la pagina--> 
+    <div class="content">
+
+        <!-- Texto que se muestra -->
+        <h2>POKEMON</h2>
+
+        <br>
+
+        <div class="container">
+            <div class="row mb-4">
+                <!-- Primer grupo de cartas (horizontal) -->
+                <!-- Imagen de charmander -->
+                <div class="container">
+                    <div class="row mb-4">
+                        <div class="col-md-4 mb-4">
+                            <div class="card text-center bg-black text-white border border-warning">
+                                <img src="{{ url_for('static', filename='Imagenes/pokemon/personajes/charmander.webp') }}"
+                                    class="img-fluid rounded" alt="Noticia">
+                                <div class="card-body">
+                                    <h3 class="card-title">Charmander Evolution</h3>
+                                    <h6 class="card-text">Charmander es un Pokémon de tipo Fuego, con 3 evoluciones....</h6>
+                                    <div class="more-info" style="display: none;">
+                                        <h6>Conocido por su cola flameante, que
+                                            representa su energía interna. En su evolución, Charmander se convierte en
+                                            Charmeleon al nivel 16, un Pokémon más agresivo y ardiente, con un fuego más
+                                            intenso en su cola.<br>
+                                            A su vez, Charmeleon evoluciona a Charizard al nivel 36, alcanzando una forma
+                                            poderosa, con alas que le permiten volar y un fuego aún más devastador.
+                                            Charizard es de tipo Fuego/Volador y es uno de los Pokémon más icónicos de la
+                                            franquicia.</h6>
+                                    </div>
+                                    <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                    <a href="#" class="btn btn-outline-warning read-less" style="display: none;">Leer
+                                        menos</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pidgey -->
+                        <div class="col-md-4 mb-4">
+                            <div class="card text-center bg-black text-white border border-warning">
+                                <img src="{{ url_for('static', filename='Imagenes/pokemon/personajes/pidgey.webp') }}"
+                                    class="img-fluid rounded" alt="Noticia">
+                                <div class="card-body">
+                                    <h3 class="card-title">PidGey</h3>
+                                    <h6 class="card-text">Pidgey es un Pokémon volador ¡perfecto para la aventura aérea!....
+                                    </h6>
+                                    <div class="more-info" style="display: none;">
+                                        <h6>Conocido por su apariencia de
+                                            pequeño pájaro.<br>
+                                            Se caracteriza por su agilidad y habilidad para volar a bajas altitudes. Pidgey
+                                            es común en zonas rurales y suele vivir en grupos. Evoluciona a Pidgeotto al
+                                            nivel 18, y luego a Pidgeot al nivel 36, donde alcanza una forma más grande y
+                                            poderosa, convirtiéndose en un formidable compañero en batallas. Su capacidad
+                                            para moverse rápidamente lo hace muy versátil.</h6>
+                                    </div>
+                                    <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                    <a href="#" class="btn btn-outline-warning read-less" style="display: none;">Leer
+                                        menos</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Imagen de Pikachu -->
+                        <div class="col-md-4 mb-4">
+                            <div class="card text-center bg-black text-white border border-warning">
+                                <img src="{{ url_for('static', filename='Imagenes/pokemon/personajes/pikachu.webp') }}"
+                                    class="img-fluid rounded" alt="Noticia">
+                                <div class="card-body">
+                                    <h3 class="card-title">Pikachu</h3>
+                                    <h6 class="card-text">Pikachu es de tipo Eléctrico, con una evolución: Raichu....</h6>
+                                    <div class="more-info" style="display: none;">
+                                        <h6>
+                                            Conocido por su apariencia de pequeño
+                                            roedor amarillo con mejillas que almacenan electricidad. <br>
+                                            Es el compañero inseparable de Ash Ketchum en la serie de anime. Pikachu es
+                                            ágil, amigable y tiene la habilidad de generar potentes descargas eléctricas,
+                                            como el ataque "Impactrueno". Evoluciona de Pichu cuando alcanza una relación
+                                            fuerte de amistad y puede evolucionar a Raichu usando una piedra trueno.</h6>
+                                    </div>
+                                    <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                    <a href="#" class="btn btn-outline-warning read-less" style="display: none;">Leer
+                                        menos</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Resto de las cartas... (repite la misma estructura para Groudon, Mewtwo, Umbreon, etc.) -->
+
+                    </div>
+                </div>
+
+
+
+                <div class="row">
+                    <!-- Imagen de Groudon -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card text-center bg-black text-white border border-warning">
+                            <img src="{{ url_for('static', filename='Imagenes/pokemon/personajes/groudon.webp') }}"
+                                class="img-fluid rounded" alt="Groudon">
+                            <div class="card-body">
+                                <h3 class="card-title">Groudon</h3>
+                                <h6 class="card-text">Groudon es un Pokémon de tipo Tierra, conocido por su capacidad de
+                                    controlar la tierra y el magma....</h6>
+                                <div class="more-info" style="display:none;">
+                                    <h6>Conocido como el "Pokémon de la Tierra" y uno de los guardianes de la región de
+                                        Hoenn. <br>Su imponente figura es de gran tamaño, con un cuerpo robusto y una
+                                        coloración roja y negra, con marcas amarillas en su espalda.<br> Es capaz de
+                                        controlar el terreno y provocar terremotos, y se dice que tiene el poder de secar
+                                        océanos y crear continentes. Groudon es la contraparte de Kyogre, el Pokémon del
+                                        agua, y juega un papel central en el equilibrio climático de la región.
+                                    </h6>
+                                </div>
+                                <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                <a href="#" class="btn btn-outline-warning read-less" style="display:none;">Leer menos</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Imagen de Mewtwo -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card text-center bg-black text-white border border-warning">
+                            <img src="{{ url_for('static', filename='Imagenes/pokemon/personajes/mewtwo.webp') }}"
+                                class="img-fluid rounded" alt="Mewtwo">
+                            <div class="card-body">
+                                <h3 class="card-title">Mewtwo</h3>
+                                <h6 class="card-text">Mewtwo es un Pokémon de tipo Psíquico, conocido por su gran
+                                    inteligencia y
+                                    poder psíquico.</h6>
+                                <div class="more-info" style="display:none;">
+                                    <h6>
+                                        Creado a partir de la manipulación genética de Mew, con el objetivo de ser una
+                                        versión más poderosa.<br> Tiene una apariencia humanoide, con un cuerpo musculoso,
+                                        cola larga y una expresión de determinación.<br> Es conocido por su inteligencia,
+                                        habilidades psíquicas excepcionales y su actitud algo arrogante, fruto de su origen
+                                        artificial y su lucha interna por encontrar su propósito.</h6>
+                                </div>
+                                <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                <a href="#" class="btn btn-outline-warning read-less" style="display:none;">Leer menos</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Imagen de Umbreon -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card text-center bg-black text-white border border-warning">
+                            <img src="{{ url_for('static', filename='Imagenes/pokemon/personajes/umbreon.webp') }}"
+                                class="img-fluid rounded" alt="Umbreon">
+                            <div class="card-body">
+                                <h3 class="card-title">Umbreon</h3>
+                                <h6 class="card-text">Umbreon es un Pokémon de tipo Siniestro, conocido por su lealtad y
+                                    habilidades defensivas.</h6>
+                                <div class="more-info" style="display:none;">
+                                    <h6>Conocido por su apariencia elegante y su vínculo con la oscuridad. <br>Evoluciona de
+                                        Eevee cuando se sube de nivel durante la noche con alta amistad. Tiene un cuerpo
+                                        negro y suave, con anillos amarillos brillantes en su torso, orejas y cola, que
+                                        resplandecen en la oscuridad. <br>Umbreon es calmado y reservado, pero muy leal y
+                                        protector con su entrenador. Sus habilidades incluyen una gran agilidad y poder de
+                                        ataque, siendo un formidable oponente en combate.</h6>
+                                </div>
+                                <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                <a href="#" class="btn btn-outline-warning read-less" style="display:none;">Leer menos</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+
+
+
+                <div class="reviews-section">
+
+                    <h1><b>COMENTARIOS</b></h1>
+
+                    <!-- FORMULARIO -->
+                    <form>
+                        <div class="form-group">
+                            <p><label for="formGroupExampleInput">Comentario</label></p>
+                            <input type="text" class="form-control" id="formGroupExampleInput"
+                                placeholder="Tu comentario sobre Pokémon">
+                            <input type="submit" value="Enviar" class="btn-enviar">
+                        </div>
+                    </form>
+
+                    <br>
+
+                    <div class="review" style="text-align: left;">
+                        <h2><b>User165</b></h2>
+                        <h4>¡Charizard es simplemente increíble! Siempre he amado su diseño, y cuando lo vi por primera vez,
+                            supe que
+                            quería que fuera parte de mi equipo. Ese fuego que lanza y su habilidad para volar son solo
+                            geniales. Además,
+                            ver a mi Charizard megaevolucionar en las batallas es uno de los momentos más épicos de mi
+                            experiencia como
+                            entrenador. ¡Definitivamente es un Pokémon que nunca pasa de moda!</h4>
+                    </div>
+
+                    <div class="review" style="text-align: left;">
+                        <h2><b>User465</b></h2>
+                        <h4>¡Pikachu es el mejor! No hay nada como ver a este pequeño eléctrico en acción. Su adorable
+                            carita y
+                            esos
+                            ataques de electricidad siempre me hacen sonreír. Es el Pokémon que todos aman, y no es solo
+                            porque
+                            sea el
+                            compañero de Ash. ¡Es un verdadero ícono! Siempre quise tener un Pikachu en mi equipo, y cada
+                            vez
+                            que lo
+                            veo, me recuerda por qué empecé a amar esta franquicia en primer lugar.</h4>
+                    </div>
+
+                    <div class="review" style="text-align: left;">
+                        <h2><b>User785</b></h2>
+                        <h4>¡Ah, Pidgey! El clásico de todos los tiempos. Este pequeño volador es el primer Pokémon que
+                            muchos
+                            de
+                            nosotros atrapamos en nuestras aventuras. Me encanta su evolución a Pidgeotto y luego a Pidgeot.
+                            Es
+                            como
+                            tener un compañero fiel que siempre está ahí para ayudarte en tus batallas. Aunque no es el más
+                            fuerte,
+                            siempre tendrá un lugar especial en mi corazón como el primer Pokémon que capturé.</h4>
+                    </div>
+
+                    <div class="review" style="text-align: left;">
+                        <h2><b>User645</b></h2>
+                        <h4>Umbreon es simplemente espectacular. Su diseño oscuro y elegante me encanta, y su tipo Siniestro
+                            le
+                            da
+                            un toque misterioso. Siempre me ha fascinado cómo se ve en la noche, con sus anillos brillando.
+                            En
+                            las
+                            batallas, es un verdadero tanque y puede aguantar mucho daño. ¡Definitivamente se ha ganado un
+                            lugar
+                            en
+                            mi equipo por siempre!</h4>
+                    </div>
+
+                    <div class="review" style="text-align: left;">
+                        <h2><b>User645</b></h2>
+                        <h4>¡Groudon es un monstruo! Como Pokémon legendario de tipo Tierra, su poder es simplemente
+                            asombroso.
+                            La primera vez que lo vi en los juegos, me quedé impresionado por su tamaño y su habilidad para
+                            controlar
+                            el clima. Es un Pokémon que realmente se siente como un dios de la tierra. Cada vez que lo uso
+                            en
+                            batallas, siento que tengo una ventaja enorme. ¡Es un verdadero símbolo de poder en el mundo
+                            Pokémon!</h4>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+{% endblock %}

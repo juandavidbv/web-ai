@@ -1,0 +1,188 @@
+<!-- extender layout -->
+{% extends 'pagina/layout.html'%}
+<!-- da el nombre a la pestaña de la paginaactual -->
+{% block title%} DBPersonajes {% endblock%}
+
+{% block contenido %}{% include 'pagina/estilos/menu_ppal.html' %}
+<h2 style="text-align: center; color: white;"> DRAGON BALL</h2>
+<br>
+
+
+<div class="container">
+    <div class="row mb-4">
+        <!-- Primer grupo de cartas (horizontal) -->
+        <!-- Imagen de charmander -->
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-md-4 mb-4">
+                    <div class="card text-center bg-black text-white border border-warning">
+                        <img src="{{url_for('static',filename='Imagenes/dead/L.webp')}}"
+                            class="img-fluid rounded" alt="Noticia">
+                        <div class="card-body">
+                            <h3 class="card-title">L</h3>
+                            <h6 class="card-text">L es un personaje principal del manga y anime Death Note ....</h6>
+                            <div class="more-info" style="display: none;">
+                                <h6>
+                                    Es un detective genial y excéntrico, conocido por su habilidad para resolver casos complejos. Tiene una apariencia inusual, con cabello oscuro y desordenado, y una postura encorvada. A menudo se muestra distante y enigmático, pero es muy inteligente y estratégico. Su lucha contra Kira, el protagonista antagonista, es central en la trama de la serie.</h6>
+                            </div>
+                            <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                            <a href="#" class="btn btn-outline-warning read-less" style="display: none;">Leer
+                                menos</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pidgey -->
+                <div class="col-md-4 mb-4">
+                    <div class="card text-center bg-black text-white border border-warning">
+                        <img src="{{url_for('static',filename='Imagenes/dead/light.webp')}}"
+                            class="img-fluid rounded" alt="Noticia">
+                        <div class="card-body">
+                            <h3 class="card-title">Light Yagami</h3>
+                            <h6 class="card-text">Light Yagami es el protagonista principal de Death Note.....
+                            </h6>
+                            <div class="more-info" style="display: none;">
+                                <h6>
+                                    Un brillante estudiante de secundaria, es inteligente, ambicioso y tiene un fuerte sentido de justicia. Tras encontrar el Death Note, decide eliminar a los criminales para crear un mundo ideal bajo su control, asumiendo la identidad de "Kira". Su lucha mental con el detective L es uno de los ejes de la trama, mostrando su transformación de héroe a villano a lo largo de la serie.</h6>
+                            </div>
+                            <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                            <a href="#" class="btn btn-outline-warning read-less" style="display: none;">Leer
+                                menos</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen de Pikachu -->
+                <div class="col-md-4 mb-4">
+                    <div class="card text-center bg-black text-white border border-warning">
+                        <img src="{{url_for('static',filename='Imagenes/dead/ryuk.webp')}}"
+                            class="img-fluid rounded" alt="Noticia">
+                        <div class="card-body">
+                            <h3 class="card-title">Ryuk</h3>
+                            <h6 class="card-text">Ryuk es un shinigami (dios de la muerte) en Death Note....</h6>
+                            <div class="more-info" style="display: none;">
+                                <h6>
+                                    Su apariencia es la de una figura alta, delgada, con piel grisácea, alas oscuras y ojos amarillos brillantes. Es el que deja caer el Death Note en el mundo humano, lo que desencadena la historia. Aunque inicialmente parece distante y curioso, su presencia y acciones influyen en los eventos. Ryuk observa las decisiones de Light con cierto entretenimiento, sin intervenir directamente en sus actos.</h6>
+                            </div>
+                            <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                            <a href="#" class="btn btn-outline-warning read-less" style="display: none;">Leer
+                                menos</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Resto de las cartas... (repite la misma estructura para Groudon, Mewtwo, Umbreon, etc.) -->
+
+            </div>
+        </div>
+
+
+
+        <div class="row">
+            <!-- Imagen de Groudon -->
+            <div class="col-md-4 mb-4">
+                <div class="card text-center bg-black text-white border border-warning">
+                    <img src="{{url_for('static',filename='Imagenes/dead/near.webp')}}"
+                        class="img-fluid rounded" alt="Groudon">
+                    <div class="card-body">
+                        <h3 class="card-title">Near</h3>
+                        <h6 class="card-text">Near es un personaje de Death Note y uno de los sucesores de L.....</h6>
+                        <div class="more-info" style="display:none;">
+                            <h6>Es un joven prodigio, inteligente y estratega, que toma el liderazgo en la investigación contra Kira tras la muerte de L. Su apariencia es tranquila y meticulosa, con cabello blanco y un estilo infantil. A menudo se muestra frío y calculador, pero tiene un enfoque detallado en los casos. Su enfrentamiento con Light Yagami (Kira) es crucial para la resolución de la serie.</h6>
+                        </div>
+                        <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                        <a href="#" class="btn btn-outline-warning read-less" style="display:none;">Leer menos</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Imagen de Mewtwo -->
+            <div class="col-md-4 mb-4">
+                <div class="card text-center bg-black text-white border border-warning">
+                    <img src="{{url_for('static',filename='Imagenes/dead/mello.webp')}}"
+                        class="img-fluid rounded" alt="Mewtwo">
+                    <div class="card-body">
+                        <h3 class="card-title">Mello</h3>
+                        <h6 class="card-text">Mello es un personaje de Death Note y uno de los sucesores de L.....</h6>
+                        <div class="more-info" style="display:none;">
+                            <h6>
+                                
+                                A diferencia de Near, Mello tiene una personalidad impulsiva, emocional y audaz. Su apariencia incluye cabello rubio y una actitud desafiante. Mello se enfoca en capturar a Kira mediante métodos más arriesgados y violentos, buscando superar a Near y a L. Aunque su estilo es más desordenado y agresivo, su inteligencia y determinación lo convierten en un rival formidable en la lucha contra Light.</h6>
+                        </div>
+                        <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                        <a href="#" class="btn btn-outline-warning read-less" style="display:none;">Leer menos</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Imagen de Umbreon -->
+            <div class="col-md-4 mb-4">
+                <div class="card text-center bg-black text-white border border-warning">
+                    <img src="{{url_for('static',filename='Imagenes/dead/kira.webp')}}"
+                        class="img-fluid rounded" alt="Umbreon">
+                    <div class="card-body">
+                        <h3 class="card-title">Kira</h3>
+                        <h6 class="card-text">Kira es la identidad asumida por Light Yagami ....</h6>
+                        <div class="more-info" style="display:none;">
+                            <h6> Es un joven brillante que, tras obtener el Death Note, decide usarlo para eliminar a criminales y crear un mundo "perfecto" bajo su control. Con una visión distorsionada de la justicia, se ve a sí mismo como un dios, llevando a cabo su misión con frialdad y manipulación. Su conflicto con L, quien lo persigue para desenmascararlo, es el eje central de la trama, mostrando su transformación de héroe a villano.</h6>
+                        </div>
+                        <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                        <a href="#" class="btn btn-outline-warning read-less" style="display:none;">Leer menos</a>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+
+
+    </div>
+
+    <section id="reviews" style="color: white;">
+
+
+        <div class="reviews-section">
+
+            <h2><b>Reseñas</b></h2>
+            <h3>Se parte de las reseñas y unete a la discucion.</h3>
+
+            <br>
+
+
+            <!-- FORMULARIO -->
+            <form>
+                <div class="form-group">
+                    <h3><label for="formGroupExampleInput"><b>Comentario</b></label></h3>
+                    <input type="text" class="form-control" id="formGroupExampleInput" placeholder="Tu comentario">
+                    <input type="submit" value="Enviar" class="btn-enviar">
+                </div>
+            </form>
+
+            <br>
+
+            <h1><b>otras personas</b></h1>
+            <div class="review">
+                <h2><b>UserKira</b></h2>
+                <h4>Kira, o Light Yagami, es uno de los personajes más fascinantes de Death Note. Su transformación de un estudiante brillante a un dios de la muerte es impactante. La manera en que utiliza el Death Note para eliminar criminales y crear un mundo ideal es tanto admirable como aterradora. Su inteligencia y estrategia en cada movimiento hacen que sea un antagonista inolvidable.</h4>
+            </div>
+            
+            <div class="review">
+                <h2><b>UserL</b></h2>
+                <h4>L es el mejor detective del mundo y su enfrentamiento con Kira es un juego de ingenio sin igual. Su forma de pensar y su peculiar personalidad lo hacen destacar. La dinámica entre L y Kira es electrizante, ya que ambos son extremadamente inteligentes y están siempre un paso adelante. Me encanta cómo L se mantiene en las sombras, usando su astucia para resolver el misterio detrás de los asesinatos.</h4>
+            </div>
+            
+            <div class="review">
+                <h2><b>UserRyuk</b></h2>
+                <h4>Ryuk, el shinigami que introduce a Light al Death Note, es un personaje intrigante. Su desinterés por el mundo humano y su amor por las manzanas lo hacen único. A pesar de ser un ser sobrenatural, su actitud despreocupada y su curiosidad por la humanidad añaden un toque de humor a la serie. Es fascinante ver cómo observa los eventos sin intervenir, lo que lo convierte en un espectador clave en la historia.</h4>
+            </div>
+            
+            <div class="review">
+                <h2><b>UserShinigami</b></h2>
+                <h4>Los shinigami en Death Note son seres que representan la muerte y su existencia está llena de reglas y curiosidades. La forma en que interactúan con los humanos y el impacto que tienen en la trama es fascinante. A través de personajes como Ryuk, podemos ver cómo la vida y la muerte se entrelazan, y cómo los deseos humanos pueden influir en el destino de muchos. ¡Son una parte esencial del mundo de Death Note!</h4>
+            </div>
+
+    </section>
+
+
+    {% endblock %}

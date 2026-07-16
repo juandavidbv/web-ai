@@ -1,0 +1,195 @@
+<!-- extender layout -->
+{% extends 'pagina/layout.html' %}
+<!-- da el nombre a la pestaña de la paginaactual -->
+{% block title %} PAGINA 1 {% endblock %}
+
+{% block contenido %}
+
+    {% include 'pagina/estilos/menu_ppal.html'  %} <!--para el menu-->
+
+    {% include 'pagina/estilos/pagina_1.html'  %}<!--css de la pagina--> 
+    <div class="content">
+
+        <!-- Texto que se muestra -->
+        <h2>POKEMON</h2>
+
+        <br>
+
+        <div class="container">
+            <div class="row mb-4">
+                <!-- Primer grupo de cartas (horizontal) -->
+                <!-- Imagen de charmander -->
+                <div class="container">
+                    <div class="row mb-4">
+                        <div class="col-md-4 mb-4">
+                            <div class="card text-center bg-black text-white border border-warning">
+                                <img src="{{ url_for('static', filename='Imagenes/naruto/naruto.webp') }}"
+                                    class="img-fluid rounded" alt="Noticia">
+                                <div class="card-body">
+                                    <h3 class="card-title">Naruto</h3>
+                                    <h6 class="card-text">Naruto Uzumaki es el protagonista de la serie Naruto....</h6>
+                                    <div class="more-info" style="display: none;">
+                                        <h6>Creada por Masashi Kishimoto. Es un joven ninja que, desde pequeño, ha soñado con convertirse en Hokage, el líder más fuerte de su aldea, para ganarse el respeto de los demás. A lo largo de su aventura, Naruto enfrenta desafíos, lucha contra poderosos enemigos y forma profundas amistades. Su carácter valiente, su deseo de proteger a sus seres queridos y su incansable esfuerzo lo convierten en un héroe inspirador.</h6>
+                                    </div>
+                                    <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                    <a href="#" class="btn btn-outline-warning read-less" style="display: none;">Leer menos</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pidgey -->
+                        <div class="col-md-4 mb-4">
+                            <div class="card text-center bg-black text-white border border-warning">
+                                <img src="{{ url_for('static', filename='Imagenes/naruto/saske.webp') }}"
+                                    class="img-fluid rounded" alt="Noticia">
+                                <div class="card-body">
+                                    <h3 class="card-title">Sasuke</h3>
+                                    <h6 class="card-text">Sasuke Uchiha es uno de los personajes principales de Naruto.....
+                                    </h6>
+                                    <div class="more-info" style="display: none;">
+                                        <h6>
+                                            Miembro del clan Uchiha, es un prodigio en las artes ninja, pero su vida está marcada por la tragedia: su hermano Itachi mató a todo su clan. Consumido por el deseo de venganza, Sasuke busca poder a toda costa, lo que lo lleva a tomar decisiones oscuras. A lo largo de la serie, su relación con Naruto y su propia lucha interna lo llevan a un camino de redención y autodescubrimiento.</h6>
+                                    </div>
+                                    <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                    <a href="#" class="btn btn-outline-warning read-less" style="display: none;">Leer
+                                        menos</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Imagen de Pikachu -->
+                        <div class="col-md-4 mb-4">
+                            <div class="card text-center bg-black text-white border border-warning">
+                                <img src="{{ url_for('static', filename='Imagenes/naruto/madara.webp') }}"
+                                    class="img-fluid rounded" alt="Noticia">
+                                <div class="card-body">
+                                    <h3 class="card-title">Madara</h3>
+                                    <h6 class="card-text">Madara Uchiha es uno de los antagonistas más poderosos de Naruto.....</h6>
+                                    <div class="more-info" style="display: none;">
+                                        <h6>
+                                           
+                                        Miembro del legendario clan Uchiha, fue un líder visionario que, junto a Hashirama Senju, fundó la aldea de Konoha. Sin embargo, su ambición y su deseo de obtener poder absoluto lo llevaron a enfrentarse a Hashirama y a sus propios compañeros. Madara busca imponer su visión del mundo a través del control absoluto y la ilusión del Tsukuyomi Infinito, buscando la paz a su manera, a costa de la libertad de los demás.</h6>
+                                    </div>
+                                    <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                    <a href="#" class="btn btn-outline-warning read-less" style="display: none;">Leer
+                                        menos</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Resto de las cartas... (repite la misma estructura para Groudon, Mewtwo, Umbreon, etc.) -->
+
+                    </div>
+                </div>
+
+
+
+                <div class="row">
+                    <!-- Imagen de Groudon -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card text-center bg-black text-white border border-warning">
+                            <img src="{{ url_for('static', filename='Imagenes/naruto/kakashi.webp') }}"
+                                class="img-fluid rounded" alt="Groudon">
+                            <div class="card-body">
+                                <h3 class="card-title">Kakashi</h3>
+                                <h6 class="card-text">Kakashi Hatake es uno de los personajes más importantes de Naruto.....</h6>
+                                <div class="more-info" style="display:none;">
+                                    <h6>
+                                         Exlíder del Equipo 7, mentor de Naruto, Sasuke y Sakura, y uno de los ninjas más talentosos de la aldea de Konoha. Kakashi es conocido por su famosa máscara, su Sharingan (ojo copiado) y su actitud tranquila y reservada. A pesar de su pasado marcado por la tragedia y la pérdida de seres queridos, Kakashi se convierte en un líder sabio y protector, guiando a sus alumnos y ayudando a mantener la paz en el mundo ninja.
+                                    </h6>
+                                </div>
+                                <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                <a href="#" class="btn btn-outline-warning read-less" style="display:none;">Leer menos</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Imagen de Mewtwo -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card text-center bg-black text-white border border-warning">
+                            <img src="{{ url_for('static', filename='Imagenes/naruto/itachi.webp') }}"
+                                class="img-fluid rounded" alt="Mewtwo">
+                            <div class="card-body">
+                                <h3 class="card-title">Itachi</h3>
+                                <h6 class="card-text">Itachi Uchiha es un personaje complejo y trágico de Naruto....</h6>
+                                <div class="more-info" style="display:none;">
+                                    <h6>
+                                                                            
+                                    Hermano mayor de Sasuke, fue un prodigio del clan Uchiha, conocido por su habilidad excepcional y su poder en el combate. Sin embargo, su vida está marcada por una tragedia: asesinó a su propio clan bajo las órdenes del gobierno de la aldea para evitar una guerra interna, sacrificando su reputación y su relación con Sasuke. A lo largo de la serie, se revela que sus acciones fueron motivadas por un profundo amor y sacrificio para proteger a su hermano y al mundo.
+
+
+
+                                    </h6>
+                                </div>
+                                <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                <a href="#" class="btn btn-outline-warning read-less" style="display:none;">Leer menos</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Imagen de Umbreon -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card text-center bg-black text-white border border-warning">
+                            <img src="{{ url_for('static', filename='Imagenes/naruto/obitoo.webp') }}"
+                                class="img-fluid rounded" alt="Umbreon">
+                            <div class="card-body">
+                                <h3 class="card-title">Obito</h3>
+                                <h6 class="card-text">Obito Uchiha es un personaje clave en Naruto....</h6>
+                                <div class="more-info" style="display:none;">
+                                    <h6>
+                                        inicialmente presentado como un héroe en su juventud, miembro del Equipo Minato junto a Kakashi y Rin. Tras sufrir una tragedia y ser aparentemente muerto en combate, Obito es rescatado y manipulado, adoptando una nueva identidad como Tobi. Como líder de la organización Akatsuki, busca desatar el Tsukuyomi Infinito para crear un mundo sin dolor, impulsado por su profundo sufrimiento y desilusión con la humanidad. Su historia está marcada por la venganza, la manipulación y la redención.</h6>
+                                </div>
+                                <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                <a href="#" class="btn btn-outline-warning read-less" style="display:none;">Leer menos</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+
+
+
+                <div class="reviews-section">
+
+                    <h1><b>COMENTARIOS</b></h1>
+
+                    <!-- FORMULARIO -->
+                    <form>
+                        <div class="form-group">
+                            <p><label for="formGroupExampleInput">Comentario</label></p>
+                            <input type="text" class="form-control" id="formGroupExampleInput"
+                                placeholder="Tu comentario sobre Pokémon">
+                            <input type="submit" value="Enviar" class="btn-enviar">
+                        </div>
+                    </form>
+
+                    <br>
+
+                    <div class="review" style="text-align: left;">
+                        <h2><b>UserNaruto</b></h2>
+                        <h4>¡Naruto es un verdadero héroe! Desde su infancia, ha demostrado una determinación inquebrantable para convertirse en Hokage. Su viaje es inspirador, y su capacidad para conectar con los demás, incluso con enemigos como Obito y Madara, es lo que lo hace tan especial. Me encanta cómo ha crecido a lo largo de la serie, convirtiéndose en un líder fuerte y compasivo.</h4>
+                    </div>
+                    
+                    <div class="review" style="text-align: left;">
+                        <h2><b>UserMadaraFan</b></h2>
+                        <h4>Madara Uchiha es uno de los antagonistas más complejos de la serie. Su visión del mundo y su deseo de crear un sueño compartido, aunque distorsionado, lo convierten en un personaje fascinante. Su poder es abrumador, y su rivalidad con Hashirama y Naruto añade una profundidad increíble a la historia. ¡Definitivamente es uno de mis personajes favoritos!</h4>
+                    </div>
+                    
+                    <div class="review" style="text-align: left;">
+                        <h2><b>UserObito</b></h2>
+                        <h4>Obito Uchiha tiene una de las historias más trágicas en Naruto. Su transformación de un joven idealista a un villano es impactante. A pesar de sus acciones, hay momentos en los que se puede ver su lucha interna y su deseo de redención. La relación que tiene con Kakashi y Naruto es clave para su desarrollo, y su historia añade mucha profundidad a la trama.</h4>
+                    </div>
+                    
+                    <div class="review" style="text-align: left;">
+                        <h2><b>UserKakashi</b></h2>
+                        <h4>Kakashi Hatake es un personaje icónico. Su habilidad como ninja y su personalidad relajada lo convierten en un gran líder y mentor. Me encanta cómo ha guiado a Naruto, Sasuke y Sakura a lo largo de su viaje. Además, su historia personal y su conexión con Obito le dan una profundidad emocional que lo hace aún más interesante.</h4>
+                    </div>
+                    
+                    <div class="review" style="text-align: left;">
+                        <h2><b>UserSasuke</b></h2>
+                        <h4>Sasuke Uchiha es un personaje que ha pasado por muchas transformaciones. Desde su deseo de venganza hasta su búsqueda de redención, su viaje es uno de los más complejos de la serie. Su relación con Naruto es fundamental, y ver cómo se han apoyado y desafiado mutuamente es uno de los aspectos más emocionantes de la historia. ¡Sasuke siempre tendrá un lugar especial en mi corazón!</h4>
+                    </div>
+
+{% endblock %}

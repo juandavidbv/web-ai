@@ -1,0 +1,267 @@
+<!-- extender layout -->
+{% extends 'pagina/layout.html'%}
+<!-- da el nombre a la pestaña de la paginaactual -->
+{% block title%} APLICACION {% endblock%}
+
+{% block contenido %}
+
+    <!-- bloque del manu -->
+    {% include 'pagina/estilos/menu_ppal.html'  %}
+    <div class="content">
+
+        
+
+        <header>
+            <p>Bienvenido a ANIMEHIVE</p>
+            <br>
+            <h3>Un proyecto dedicado a los amantes del anime.</h3>
+
+            <br><br>
+        </header>
+
+        <br>
+
+        <nav>
+            <ul style="list-style: none; padding: 0;">
+                <li style="display: inline; margin-right: 20px;">
+                    <a href="#anime-list">Lista de Animes</a>
+                </li>
+                <li style="display: inline; margin-right: 20px;">
+                    <a href="#reviews">Reseñas</a>
+                </li>
+                <li style="display: inline; margin-right: 20px;">
+                    <a href="#news">Noticias</a>
+                </li>
+                <li style="display: inline; margin-right: 20px;">
+                    <a href="#about">Sobre el Proyecto</a>
+                </li>
+            </ul>
+        </nav>
+
+        <img src="{{url_for('static',filename='Imagenes/imagen2.JPG')}}" alt="" style="z-index: -50; border-radius: 20px;">
+
+        <br><br><br>
+
+
+        <main>
+            <section id="anime-list">
+
+                <p>Lista de Animes</p>
+                <h3>Explora una extensa lista de animes organizados por género, popularidad y año de lanzamiento.</h3>
+
+                <br>
+                <div class="container">
+                    <div class="row mb-4">
+                        <!-- Primer grupo de cartas (horizontal) -->
+                        <div class="col-md-4">
+                            <div class="card text-center bg-black text-white border border-warning">
+                                <img src="{{url_for('static',filename='Imagenes/pokemono.JPG')}}" class="img-fluid rounded"
+                                    alt="Noticia">
+                                <div class="card-body">
+                                    <h5 class="card-title">POKEMON</h5>
+                                    <a href="{{url_for('Enlace_1')}}" class="btn btn-outline-warning">Leer más</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card text-center bg-black text-white border border-warning">
+                                <img src="{{url_for('static',filename='Imagenes/dragonball.JPG')}}"
+                                    class="img-fluid rounded" alt="Noticia">
+                                <div class="card-body">
+                                    <h5 class="card-title">DRAGON BALL</h5>
+                                    <a href="{{url_for('DBPersonajes')}}" class="btn btn-outline-warning">Leer más</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card text-center bg-black text-white border border-warning">
+                                <img src="{{url_for('static',filename='Imagenes/myheroaca.JPG')}}" class="img-fluid rounded"
+                                    alt="Noticia">
+                                <div class="card-body">
+                                    <h5 class="card-title">my hero academia</h5>
+                                    <a href="{{url_for('Mha')}}" class="btn btn-outline-warning">Leer más</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <!-- Resto de las cartas (vertical) -->
+                        <div class="col-md-4 mb-4">
+                            <div class="card text-center bg-black text-white border border-warning">
+                                <img src="{{url_for('static',filename='Imagenes/attackof.JPG')}}" class="img-fluid rounded"
+                                    alt="Noticia">
+                                <div class="card-body">
+                                    <h5 class="card-title">Attack on Titan</h5>
+                                    <a href="{{url_for('DBPersonajes')}}" class="btn btn-outline-warning">Leer más</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 mb-4">
+                            <div class="card text-center bg-black text-white border border-warning">
+                                <img src="{{url_for('static',filename='Imagenes/naruto.JPG')}}" class="img-fluid rounded"
+                                    alt="Noticia">
+                                <div class="card-body">
+                                    <h5 class="card-title">NARUTO</h5>
+                                    <a href="{{url_for('DBPersonajes')}}" class="btn btn-outline-warning">Leer más</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 mb-4">
+                            <div class="card text-center bg-black text-white border border-warning">
+                                <img src="{{url_for('static',filename='Imagenes/deadnote.JPG')}}" class="img-fluid rounded"
+                                    alt="Noticia">
+                                <div class="card-body">
+                                    <h5 class="card-title">DEADNOTE</h5>
+                                    <a href="{{url_for('Dead')}}" class="btn btn-outline-warning">Leer más</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="row d-flex justify-content-center"> <!--para centrarlo horizontalmente-->
+                        <div class="col-md-4 mb-4">
+                            <div class="card text-center bg-black text-white border border-warning">
+                                <img src="{{url_for('static',filename='Imagenes/demon.JPG')}}" class="img-fluid rounded"
+                                    alt="Noticia">
+                                <div class="card-body">
+                                    <h5 class="card-title">DEMON SLAYER</h5>
+                                    <a href="{{url_for('DBPersonajes')}}" class="btn btn-outline-warning">Leer más</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <br><br><br>
+
+            <section id="reviews">
+
+
+                <div class="reviews-section">
+
+                    <p>Reseñas de Animes</p>
+                    <h3>Lee reseñas y opiniones de otros usuarios sobre los animes mas populares y recientes.</h3>
+
+                    <br>
+
+
+
+
+                    <!-- FORMULARIO -->
+                    <form>
+                        <div class="form-group">
+                            <p><label for="formGroupExampleInput">Comentario</label></p>
+                            <input type="text" class="form-control" id="formGroupExampleInput" placeholder="Tu comentario">
+                            <input type="submit" value="Enviar" class="btn-enviar">
+                        </div>
+                    </form>
+
+                    <br>
+
+                    <h1><b>Reseñas Importantes</b></h1>
+                    <div class="review">
+                        <h2><b>Hayao Miyazaki</b></h2>
+                        <h4>Attack on Titan!! Una historia épica llena de acción y giros inesperados. Los personajes son
+                            profundos y la
+                            animación es impresionante.</h4>
+                    </div>
+                    <div class="review">
+                        <h2><b>Masashi Kishimoto</b></h2>
+                        <h4>My Hero Academia!! Una emocionante aventura sobre jóvenes héroes en entrenamiento. La serie
+                            combina humor, acción y
+                            lecciones importantes sobre la amistad.</h4>
+                    </div>
+                    <div class="review">
+                        <h2><b>Osamu Tezuka</b></h2>
+                        <h4>Naruto!! La historia de Naruto Uzumaki, un joven ninja que busca reconocimiento y sueña con
+                            convertirse
+                            en Hokage. La serie explora temas de amistad, perseverancia y autodescubrimiento.</h4>
+                    </div>
+                    <div class="review">
+                        <h2><b>Akira Toriyama</b></h2>
+                        <h4>Dragon Ball!! Una clásica serie de acción que sigue las aventuras de Goku mientras busca las
+                            Esferas del
+                            Dragón. Con emocionantes batallas y personajes memorables, es un pilar del anime.</h4>
+                    </div>
+                    <div class="review">
+                        <h2><b>Yoshiyuki Tomino</b></h2>
+                        <h4>Death Note!! Un thriller psicológico que sigue a un estudiante que encuentra un cuaderno con el
+                            poder de
+                            matar a cualquier persona cuyo nombre escriba en él. La serie plantea preguntas morales
+                            profundas sobre la justicia y el poder.</h4>
+                    </div>
+                </div>
+
+
+                <br><br><br>
+
+                <section id="news">
+                    <p>Noticias del Mundo del Anime</p>
+                    <h3>Mantente al día con las últimas noticias, lanzamientos y eventos relacionados con el anime.</h3>
+
+
+                    <div class="news-section">
+
+
+                        <div class="news-item">
+                            <p class="news-title">Nuevo Trailer de "Jujutsu Kaisen 0"</p>
+                            <h2 class="news-date">Publicado el 15 de octubre de 2023</h2>
+                            <h2>Se ha lanzado un nuevo tráiler que revela más detalles sobre la próxima película de "Jujutsu
+                                Kaisen". Los fans están emocionados por la animación y la historia que se avecina.</h2>
+                        </div>
+
+                        <div class="news-item">
+                            <p class="news-title">Anuncio de la Temporada 2 de "Demon Slayer"
+                            <p>
+                            <h4 class="news-date">Publicado el 12 de octubre de 2023</h4>
+                            <h2>La esperada segunda temporada de "Demon Slayer" ha sido confirmada, y se espera que se
+                                estrene en la primavera de 2024. Los detalles sobre la trama aún son un misterio.</h2>
+                        </div>
+
+                        <div class="news-item">
+                            <p class="news-title">Colaboración entre "Attack on Titan" y "Fortnite"</p>
+                            <h4 class="news-date">Publicado el 10 de octubre de 2023</h4>
+                            <h2>Fortnite ha anunciado una colaboración especial con "Attack on Titan", trayendo nuevos skins
+                                y eventos al popular juego. ¡Los fans no querrán perdérselo!</h2>
+                        </div>
+                    </div>
+
+
+
+                </section>
+
+                <br><br><br><br><br>
+
+                <section id="about">
+                    <p>Sobre el Proyecto</p>
+                    <br>
+                    <h3>ANIMEHIVE es una plataforma creada para reunir a los amantes del anime en un solo lugar. Nuestro
+                        objetivo es proporcionar un espacio donde los usuarios puedan descubrir nuevos animes, compartir sus
+                        opiniones y mantenerse informados sobre las últimas novedades en el mundo del anime. ANIMEHIVE busca
+                        fomentar una comunidad activa y apasionada, donde cada fan pueda contribuir y disfrutar de su
+                        afición.</h3>
+                </section>
+        </main>
+
+
+    </div>
+
+    
+
+
+
+    <!-- derechos de autor -->
+
+    <footer>
+        <p>&copy; 2024 Juan David Bolivar V.. Todos los derechos reservados.</p>
+    </footer>
+
+
+{% endblock %}

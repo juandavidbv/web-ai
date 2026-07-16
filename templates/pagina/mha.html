@@ -1,0 +1,235 @@
+<!-- esteder el layout -->
+{% extends 'pagina/layout.html' %}
+<!-- titulo pestaña -->
+{% block title %}MHA {% endblock %}
+
+<!-- COntenido de la pagina -->
+{% block contenido %}
+
+    {% include 'pagina/estilos/menu_ppal.html'  %}<!--css de la pagina-->
+
+    
+    {% include 'pagina/estilos/pagina_1.html'  %}<!--css de la pagina--> 
+
+    <div class="content">
+    
+        <!-- Texto que se muestra -->
+        <h2>MY HERO ACADEMY</h2>
+    
+        <br>
+    
+        <div class="container">
+            <div class="row mb-4">
+                <!-- Primer grupo de cartas (horizontal) -->
+                <!-- Imagen de charmander -->
+                <div class="container">
+                    <div class="row mb-4">
+                        <div class="col-md-4 mb-4">
+                            <div class="card text-center bg-black text-white border border-warning">
+                                <img src="{{ url_for('static', filename='Imagenes/mha/izuku.webp') }}"
+                                    class="img-fluid rounded" alt="Noticia">
+                                <div class="card-body">
+                                    <h3 class="card-title">Izuku Midoriya</h3>
+                                    <h6 class="card-text">Izuku Midoriya, el protagonista de My Hero Academia ....</h6>
+                                    <div class="more-info" style="display: none;">
+                                        <h6>
+                                            Es un joven con el sueño de convertirse en un héroe, aunque nació sin un poder
+                                            especial.<br> A pesar de su falta de habilidades, su determinación y valentía lo
+                                            convierten en un líder nato.<br> Tras recibir el poder de All Might, "One For
+                                            All", Midoriya enfrenta desafíos mientras aprende a controlar su fuerza.</h6>
+                                    </div>
+                                    <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                    <a href="#" class="btn btn-outline-warning read-less" style="display: none;">Leer
+                                        menos</a>
+                                </div>
+                            </div>
+                        </div>
+    
+                        <!-- Pidgey -->
+                        <div class="col-md-4 mb-4">
+                            <div class="card text-center bg-black text-white border border-warning">
+                                <img src="{{ url_for('static', filename='Imagenes/mha/shoto.webp') }}"
+                                    class="img-fluid rounded" alt="Noticia">
+                                <div class="card-body">
+                                    <h3 class="card-title">Shoto Todoroki</h3>
+                                    <h6 class="card-text">Shoto Todoroki, uno de los personajes principales de My Hero
+                                        Academia ....
+                                    </h6>
+                                    <div class="more-info" style="display: none;">
+                                        <h6>Es un estudiante en la U.A. con un poder único: puede controlar tanto el fuego
+                                            como el hielo. Hijo de un héroe famoso y un pasado complicado, lucha con su
+                                            identidad y las expectativas de su familia. A pesar de su frialdad y reserva, es
+                                            un joven valiente y decidido, que busca superar sus traumas y usar sus
+                                            habilidades para proteger a los demás y convertirse en un verdadero héroe.</h6>
+                                    </div>
+                                    <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                    <a href="#" class="btn btn-outline-warning read-less" style="display: none;">Leer
+                                        menos</a>
+                                </div>
+                            </div>
+                        </div>
+    
+                        <!-- Imagen de Pikachu -->
+                        <div class="col-md-4 mb-4">
+                            <div class="card text-center bg-black text-white border border-warning">
+                                <img src="{{ url_for('static', filename='Imagenes/mha/katsuki.webp') }}"
+                                    class="img-fluid rounded" alt="Noticia">
+                                <div class="card-body">
+                                    <h3 class="card-title">Katsuki Bakugo</h3>
+                                    <h6 class="card-text">Katsuki Bakugo es un personaje destacado de My Hero Academia ....
+                                    </h6>
+                                    <div class="more-info" style="display: none;">
+                                        <h6>
+                                            Conocido por su temperamento explosivo y su increíble poder. Posee la habilidad
+                                            de generar explosiones de nitroglicerina a partir de sus manos, lo que lo
+                                            convierte en uno de los estudiantes más fuertes de la U.A. Aunque es arrogante,
+                                            competitivo y a menudo parece egoísta, tiene un fuerte sentido del honor y un
+                                            profundo deseo de convertirse en el héroe número uno, respetando a quienes
+                                            considera dignos. Su desarrollo muestra un lado más complejo y maduro con el
+                                            tiempo.</h6>
+                                    </div>
+                                    <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                    <a href="#" class="btn btn-outline-warning read-less" style="display: none;">Leer
+                                        menos</a>
+                                </div>
+                            </div>
+                        </div>
+    
+                        <!-- Resto de las cartas... (repite la misma estructura para Groudon, Mewtwo, Umbreon, etc.) -->
+    
+                    </div>
+                </div>
+    
+
+    
+                <div class="row">
+                    <!-- Imagen de Groudon -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card text-center bg-black text-white border border-warning">
+                            <img src="{{ url_for('static', filename='Imagenes/mha/himiko.webp') }}"
+                                class="img-fluid rounded" alt="Groudon">
+                            <div class="card-body">
+                                <h3 class="card-title">Himiko Toga</h3>
+                                <h6 class="card-text">Himiko Toga es una de las villanas más excéntricas ....</h6>
+                                <div class="more-info" style="display:none;">
+                                    <h6>
+                                        Miembro de la Liga de Villanos. Su poder, "Transformación", le permite tomar la
+                                        apariencia de cualquier persona al consumir su sangre. Toga, con una obsesión por la
+                                        sangre y la identidad de las personas que admira. A pesar de su naturaleza
+                                        peligrosa, su comportamiento y motivaciones reflejan una profunda falta de
+                                        pertenencia, buscando aceptación en un mundo que la rechaza.
+                                    </h6>
+                                </div>
+                                <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                <a href="#" class="btn btn-outline-warning read-less" style="display:none;">Leer menos</a>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Imagen de Mewtwo -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card text-center bg-black text-white border border-warning">
+                            <img src="{{ url_for('static', filename='Imagenes/mha/mount.gif') }}" class="img-fluid rounded"
+                                alt="Mewtwo">
+                            <div class="card-body">
+                                <h3 class="card-title">Mount Lady</h3>
+                                <h6 class="card-text">Mount Lady es una heroína conocida por su habilidad para agrandarse
+                                    ....</h6>
+                                <div class="more-info" style="display:none;">
+                                    <h6>
+                                        Gracias a su poder "Gigantificación". <br>Con una personalidad extrovertida y algo
+                                        superficial, le gusta llamar la atención y disfruta de la fama que su poder le
+                                        otorga. <br>Demuestra un gran sentido del deber como heroína, combatiendo el crimen
+                                        y protegiendo a los ciudadanos.</h6>
+                                </div>
+                                <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                <a href="#" class="btn btn-outline-warning read-less" style="display:none;">Leer menos</a>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Imagen de Umbreon -->
+                    <div class="col-md-4 mb-4">
+                        <div class="card text-center bg-black text-white border border-warning">
+                            <img src="{{ url_for('static', filename='Imagenes/mha/ochaka.gif') }}" class="img-fluid rounded"
+                                alt="Umbreon">
+                            <div class="card-body">
+                                <h3 class="card-title">Ochako Uraka</h3>
+                                <h6 class="card-text">Ochako Uraraka es una de las heroínas ....</h6>
+                                <div class="more-info" style="display:none;">
+                                    <h6> Su poder, "Gravedad Cero", le permite hacer flotar objetos y personas al anular la
+                                        gravedad de lo que toca. <br>Es una persona optimista, amable y decidida, con el
+                                        sueño de convertirse en heroína para ayudar a su familia y mejorar su situación
+                                        económica. <br>Muestra una gran valentía en combate y un fuerte sentido de justicia,
+                                        siendo una aliada leal y una amiga fiel.
+    
+                                    </h6>
+                                </div>
+                                <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                                <a href="#" class="btn btn-outline-warning read-less" style="display:none;">Leer menos</a>
+                            </div>
+                        </div>
+                    </div>
+    
+    
+                </div>
+    
+
+    
+    
+                <div class="reviews-section">
+    
+                    <h1><b>COMENTARIOS</b></h1>
+    
+                    <!-- FORMULARIO -->
+                    <form>
+                        <div class="form-group">
+                            <p><label for="formGroupExampleInput">Comentario</label></p>
+                            <input type="text" class="form-control" id="formGroupExampleInput"
+                                placeholder="Tu comentario sobre Pokémon">
+                            <input type="submit" value="Enviar" class="btn-enviar">
+                        </div>
+                    </form>
+    
+                    <br>
+    
+                    <div class="review" style="text-align: left;">
+                        <h2><b>User165</b></h2>
+                        <h4>¡Mount Lady es simplemente genial! Me encanta cómo se enfrenta a los villanos con su tamaño.
+                            Además, es increíble ver cómo equilibra su vida como heroína y su carrera en el espectáculo. ¡Es
+                            un verdadero modelo a seguir y una inspiración para todos nosotros!</h4>
+                    </div>
+                    <div class="review" style="text-align: left;">
+                        <h2><b>User645</b></h2>
+                        <h4>¡Ochako es la mejor! Su Quirk de gravedad cero es tan ingenioso y útil en las peleas. Pero lo
+                            que realmente me encanta de ella es su espíritu positivo y su deseo genuino de ayudar a los
+                            demás. Su amistad con Izuku es tan pura y auténtica. ¡Definitivamente es un rayo de luz en la
+                            serie y en nuestras vidas!</h4>
+                    </div>
+                    <div class="review" style="text-align: left;">
+                        <h2><b>User785</b></h2>
+                        <h4>¡Izuku Midoriya es el alma de My Hero Academia! Su viaje de ser un chico sin poderes a
+                            convertirse en el sucesor de All Might es simplemente épico. Me inspira tanto. Además. ¡Es un
+                            verdadero héroe que nos recuerda que, con esfuerzo y dedicación, todos podemos lograr nuestras
+                            metas!</h4>
+                    </div>
+                    <div class="review" style="text-align: left;">
+                        <h2><b>User12</b></h2>
+                        <h4>¡Shoto Todoroki es uno de mis personajes favoritos! Su Quirk de fuego y hielo es tan
+                            impresionante, y me encanta cómo lo usa en combate. Pero lo que realmente me atrapa es su
+                            historia y su lucha interna con su identidad. ¡Es un personaje tan profundo y complejo que
+                            siempre me deja pensando!</h4>
+                    </div>
+                    <div class="review" style="text-align: left;">
+                        <h2><b>User1</b></h2>
+                        <h4>¡Katsuki Bakugo es un personaje que nunca pasa desapercibido! Su personalidad explosiva y su
+                            deseo de ser el mejor son realmente impactantes. Aunque a veces puede parecer arrogante. ¡Es un
+                            verdadero guerrero que siempre da lo mejor de sí!</h4>
+                    </div>
+                </div>
+    
+            </div>
+        </div>
+    </div>
+
+{% endblock %}

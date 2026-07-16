@@ -1,0 +1,188 @@
+body{
+
+    background-color: rgba(103, 88, 217, 0.6);
+    color: white;
+
+}
+
+
+/* menu principal*/
+#menu{
+    background-color: rgba(3, 62, 255, 0);
+    border-radius: 10px;
+    border: 1px solid #000;
+}
+
+/* menu */
+#menu .navbar-brand {
+    color: white;
+}
+
+#menu .navbar {
+    border: 0.7px solid gray; /* Cambia el color del borde */
+}
+
+#menu .navbar-toggler {
+    background-color: white; /* Cambia el fondo del botón de toggler */
+}
+
+#menu .nav-link {
+    color: white; /* Cambia el color de los enlaces */
+}
+
+
+
+
+
+
+
+/* imagen */
+body {
+    
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .container {
+    text-align: center;
+  }
+  
+  .glitch {
+    font-size: 5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    position: relative;
+    text-shadow: 0.05em 0 0 #00fffc, -0.03em -0.04em 0 #fc00ff,
+      0.025em 0.04em 0 #fffc00;
+    animation: glitch 725ms infinite;
+  }
+  
+  .glitch span {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+  
+  .glitch span:first-child {
+    animation: glitch 500ms infinite;
+    clip-path: polygon(0 0, 100% 0, 100% 35%, 0 35%);
+    transform: translate(-0.04em, -0.03em);
+    opacity: 0.75;
+  }
+  
+  .glitch span:last-child {
+    animation: glitch 375ms infinite;
+    clip-path: polygon(0 65%, 100% 65%, 100% 100%, 0 100%);
+    transform: translate(0.04em, 0.03em);
+    opacity: 0.75;
+  }
+  
+  @keyframes glitch {
+    0% {
+      text-shadow: 0.05em 0 0 #00fffc, -0.03em -0.04em 0 #fc00ff,
+        0.025em 0.04em 0 #fffc00;
+    }
+    15% {
+      text-shadow: 0.05em 0 0 #00fffc, -0.03em -0.04em 0 #fc00ff,
+        0.025em 0.04em 0 #fffc00;
+    }
+    16% {
+      text-shadow: -0.05em -0.025em 0 #00fffc, 0.025em 0.035em 0 #fc00ff,
+        -0.05em -0.05em 0 #fffc00;
+    }
+    49% {
+      text-shadow: -0.05em -0.025em 0 #00fffc, 0.025em 0.035em 0 #fc00ff,
+        -0.05em -0.05em 0 #fffc00;
+    }
+    50% {
+      text-shadow: 0.05em 0.035em 0 #00fffc, 0.03em 0 0 #fc00ff,
+        0 -0.04em 0 #fffc00;
+    }
+    99% {
+      text-shadow: 0.05em 0.035em 0 #00fffc, 0.03em 0 0 #fc00ff,
+        0 -0.04em 0 #fffc00;
+    }
+    100% {
+      text-shadow: -0.05em 0 0 #00fffc, -0.025em -0.04em 0 #fc00ff,
+        -0.04em -0.025em 0 #fffc00;
+    }
+  }
+  
+
+
+/* imagen */  
+  section {
+    padding: 20px;
+  }
+  
+  .hero {
+    font-size: clamp(40px, 10vw, 100px);
+    line-height: 1;
+    display: inline-block;
+    color: #fff;
+    z-index: 2;
+    letter-spacing: 10px;
+  
+    /* Bright things in dark environments usually cast that light, giving off a glow */
+    filter: drop-shadow(0 1px 3px);
+  }
+  
+  
+  .hero-container {
+    position: relative;
+    padding: 200px 0;
+    text-align: center;
+  }
+  
+  .environment {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: 0.8;
+    filter: blur(4px);
+    background: url(https://images5.alphacoders.com/132/1329226.jpeg)
+      center no-repeat;
+    background-size: cover;
+  }
+  
+
+
+
+/* Estilos para el enlace como botón */
+.boton {
+    position: relative;
+    z-index: 10001;
+    display: inline-block; /* Asegura que se comporte como un botón */
+    border-radius: 20px; /* Bordes ligeramente más redondeados */
+    background-color: #1E90FF; /* Azul más claro */
+    color: #fff; /* Texto blanco */
+    padding: 10px 20px; /* Espaciado interno */
+    border: none; /* Sin borde */
+    text-decoration: none; /* Eliminar subrayado */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Sombra más pronunciada */
+    cursor: pointer; /* Cursor de mano */
+    transition: background-color 0.3s ease, transform 0.3s ease; /* Transiciones suaves */
+    font-weight: bold; /* Texto más grueso */
+    font-size: 18px; /* Tamaño de fuente más grande */
+}
+
+.boton:hover {
+    background-color: #1C86EE; /* Azul más oscuro al pasar el ratón */
+    transform: translateY(-3px); /* Elevar el botón al pasar el ratón */
+}
+
+.boton:active {
+    background-color: #187bcd; /* Azul más oscuro al hacer clic */
+    transform: translateY(0); /* Resetear la elevación */
+}
+
+/* Opcional: mantener estilo de enlace cuando se enfoca con el teclado */
+.boton:focus {
+    outline: none; /* Eliminar el borde de enfoque por defecto */
+    box-shadow: 0 0 0 3px rgba(30, 144, 255, 0.5); /* Añadir una sombra de enfoque */
+}

@@ -1,0 +1,190 @@
+<!-- extender layout -->
+{% extends 'pagina/layout.html'%}
+<!-- da el nombre a la pestaña de la paginaactual -->
+{% block title%} DBPersonajes {% endblock%}
+
+{% block contenido %}{% include 'pagina/estilos/menu_ppal.html' %}
+<h2 style="text-align: center; color: white;"> DRAGON BALL</h2>
+<br>
+
+
+<div class="container">
+    <div class="row mb-4">
+        <!-- Primer grupo de cartas (horizontal) -->
+        <!-- Imagen de charmander -->
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-md-4 mb-4">
+                    <div class="card text-center bg-black text-white border border-warning">
+                        <img src="{{url_for('static',filename='Imagenes/db/personajes/vegeta.webp')}}"
+                            class="img-fluid rounded" alt="Noticia">
+                        <div class="card-body">
+                            <h3 class="card-title">VEGETA</h3>
+                            <h6 class="card-text">Vegeta es el príncipe de los Saiyajins, ....</h6>
+                            <div class="more-info" style="display: none;">
+                                <h6>Un guerrero con un carácter fuerte y orgulloso.<br> Al principio, era un enemigo de Goku, obsesionado con ser el más fuerte, pero a lo largo de la historia, su evolución lo convierte en uno de los personajes más complejos.<br> Su rivalidad con Goku se transforma en una relación de respeto, y aunque sigue siendo impulsivo y testarudo, su amor por su familia y su valentía lo hacen mucho más humano.</h6>
+                            </div>
+                            <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                            <a href="#" class="btn btn-outline-warning read-less" style="display: none;">Leer
+                                menos</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pidgey -->
+                <div class="col-md-4 mb-4">
+                    <div class="card text-center bg-black text-white border border-warning">
+                        <img src="{{url_for('static',filename='Imagenes/db/personajes/majin_vegeta_enojado.webp')}}"
+                            class="img-fluid rounded" alt="Noticia">
+                        <div class="card-body">
+                            <h3 class="card-title">Majin Vegeta</h3>
+                            <h6 class="card-text">Majin Vegeta es una versión de Vegeta que, ....
+                            </h6>
+                            <div class="more-info" style="display: none;">
+                                <h6>
+                                     Al ser poseído por la magia de Babidi, se deja consumir por su lado más oscuro. <br> Bajo el control de Babidi, su orgullo y sed de poder lo llevan a perder parte de su humanidad, lo que lo convierte en un ser mucho más agresivo y despiadado. <br>Aunque sigue siendo Vegeta en su esencia, la influencia del mal lo empuja a enfrentarse a Goku en una batalla feroz, demostrando su lucha interna entre el bien y el mal.</h6>
+                            </div>
+                            <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                            <a href="#" class="btn btn-outline-warning read-less" style="display: none;">Leer
+                                menos</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen de Pikachu -->
+                <div class="col-md-4 mb-4">
+                    <div class="card text-center bg-black text-white border border-warning">
+                        <img src="{{url_for('static',filename='Imagenes/db/personajes/majin_buu.webp')}}"
+                            class="img-fluid rounded" alt="Noticia">
+                        <div class="card-body">
+                            <h3 class="card-title">Majin Buu</h3>
+                            <h6 class="card-text">Majin Buu es uno de los villanos más poderosos y temibles de Dragon Ball....</h6>
+                            <div class="more-info" style="display: none;">
+                                <h6>
+                                     Originalmente una entidad maligna creada hace miles de años, su forma y personalidad cambian a lo largo de la serie.<br> Tiene varias formas, siendo las más conocidas la de su versión gorda y la del malvado Buu. <br>Su poder destructivo es inmenso, capaz de destruir planetas y convertir a sus enemigos en chocolate. A pesar de su naturaleza malvada, Buu también muestra momentos de inocencia y vulnerabilidad, especialmente en su forma más infantil.</h6>
+                            </div>
+                            <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                            <a href="#" class="btn btn-outline-warning read-less" style="display: none;">Leer
+                                menos</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Resto de las cartas... (repite la misma estructura para Groudon, Mewtwo, Umbreon, etc.) -->
+
+            </div>
+        </div>
+
+
+
+        <div class="row">
+            <!-- Imagen de Groudon -->
+            <div class="col-md-4 mb-4">
+                <div class="card text-center bg-black text-white border border-warning">
+                    <img src="{{url_for('static',filename='Imagenes/db/personajes/goku.webp')}}"
+                        class="img-fluid rounded" alt="Groudon">
+                    <div class="card-body">
+                        <h3 class="card-title">Goku</h3>
+                        <h6 class="card-text">Goku es el protagonista principal de Dragon Ball y ....</h6>
+                        <div class="more-info" style="display:none;">
+                            <h6>Uno de los guerreros más fuertes del universo. Nacido como un Saiyajin, es ingenuo, alegre y siempre busca mejorar.<br> Su amor por las peleas y la aventura lo lleva a enfrentarse a poderosos enemigos y superar sus límites una y otra vez. <br>A lo largo de la serie, su deseo de proteger a sus seres queridos y su inquebrantable esperanza en la bondad de las personas lo convierten en un verdadero héroe.
+                            </h6>
+                        </div>
+                        <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                        <a href="#" class="btn btn-outline-warning read-less" style="display:none;">Leer menos</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Imagen de Mewtwo -->
+            <div class="col-md-4 mb-4">
+                <div class="card text-center bg-black text-white border border-warning">
+                    <img src="{{url_for('static',filename='Imagenes/db/personajes/gokublack.webp')}}"
+                        class="img-fluid rounded" alt="Mewtwo">
+                    <div class="card-body">
+                        <h3 class="card-title">Goku Black</h3>
+                        <h6 class="card-text">Goku Black es una versión oscura y malvada de Goku ....</h6>
+                        <div class="more-info" style="display:none;">
+                            <h6>
+                                
+                                Aparece en el arco de Dragon Ball Super. En realidad, es Zamasu, un dios aprendiz del Universo 10, que toma el cuerpo de Goku mediante el uso de los Super Dragon Balls.<br> Con su poder como un ser inmortal y la habilidad de usar el Ki de Goku, buscando destruir a los mortales y alcanzar la perfección divina. <br>Su presencia se caracteriza por un aura siniestra y un deseo de poder absoluto, <br>llevando a Goku y sus amigos a enfrentarse a él.</h6>
+                        </div>
+                        <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                        <a href="#" class="btn btn-outline-warning read-less" style="display:none;">Leer menos</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Imagen de Umbreon -->
+            <div class="col-md-4 mb-4">
+                <div class="card text-center bg-black text-white border border-warning">
+                    <img src="{{url_for('static',filename='Imagenes/db/personajes/gokuultra.webp')}}"
+                        class="img-fluid rounded" alt="Umbreon">
+                    <div class="card-body">
+                        <h3 class="card-title">Goku Ultra</h3>
+                        <h6 class="card-text">Goku Ultra Instinto es una de las transformaciones más poderosas ....</h6>
+                        <div class="more-info" style="display:none;">
+                            <h6> Al dominar el Ultra Instinto, Goku logra actuar sin pensar, confiando completamente en su cuerpo y en sus instintos. <br>Esta habilidad le otorga una velocidad y agilidad increíbles, además de un poder de combate casi inigualable. <br>Su mente y cuerpo trabajan al unísono, permitiéndole esquivar y atacar con una precisión perfecta. El Ultra Instinto es un estado extremadamente difícil de controlar, llevando su poder a nuevas alturas.</h6>
+                        </div>
+                        <a href="#" class="btn btn-outline-warning read-more">Leer más</a>
+                        <a href="#" class="btn btn-outline-warning read-less" style="display:none;">Leer menos</a>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+
+
+    </div>
+
+    <section id="reviews" style="color: white;">
+
+
+        <div class="reviews-section">
+
+            <h2><b>Reseñas</b></h2>
+            <h3>Se parte de las reseñas y unete a la discucion.</h3>
+
+            <br>
+
+
+            <!-- FORMULARIO -->
+            <form>
+                <div class="form-group">
+                    <h3><label for="formGroupExampleInput"><b>Comentario</b></label></h3>
+                    <input type="text" class="form-control" id="formGroupExampleInput" placeholder="Tu comentario">
+                    <input type="submit" value="Enviar" class="btn-enviar">
+                </div>
+            </form>
+
+            <br>
+
+            <h1><b>otras personas</b></h1>
+            <div class="review">
+                <h2><b>User1231</b></h2>
+                <h4>¡Goku Ultra es simplemente increíble! Cada vez que se transforma, siento que estoy viendo algo verdaderamente épico. Su dominio del Ultra Instinct es asombroso, y esa velocidad y poder son simplemente inigualables. Es como si hubiera alcanzado un nuevo nivel de divinidad. ¡No puedo esperar a ver qué más puede hacer en futuras batallas!</h4>
+            </div>
+            <div class="review">
+                <h2><b>User4564</b></h2>
+                <h4>¡Vegeta es el príncipe de todos los Saiyajins y no hay nadie como él! Su orgullo y determinación son inspiradores. Me encanta cómo siempre busca superarse y no se rinde, incluso cuando las cosas se ponen difíciles. Su transformación a Majin Vegeta fue un momento espectacular que mostró su lado más oscuro y poderoso. ¡Definitivamente es uno de mis personajes favoritos!</h4>
+            </div>
+            <div class="review">
+                <h2><b>User3215</b></h2>
+                <h4>Majin Boo es uno de los villanos más intrigantes de Dragon Ball. Su capacidad para absorber a otros y sus múltiples formas son impresionantes. Aunque es un villano, a veces me resulta un poco cómico y adorable, especialmente en sus interacciones con otros personajes. Su batalla contra Goku y Vegeta fue épica y mostró lo que significa realmente ser un guerrero. ¡Es un personaje que siempre deja una impresión!</h4>
+            </div>
+            <div class="review">
+                <h2><b>User654654</b></h2>
+                <h4>¡Goku Black es un villano que me dejó sin palabras! Su historia es fascinante y su poder es aterrador. La forma en que toma la apariencia de Goku pero con una maldad tan profunda es simplemente genial. Las peleas que tiene con los otros personajes son intensas y llenas de emoción. Me encanta cómo trae un giro oscuro a la serie, ¡definitivamente es uno de los antagonistas más memorables!</h4>
+            </div>
+            <div class="review">
+                <h2><b>User8645</b></h2>
+                <h4>¡Majin Vegeta es un personaje que siempre recordaré! Su transformación fue un momento impactante que mostró su lucha interna entre el orgullo y la oscuridad. La batalla contra Goku fue una de las más emocionantes de toda la serie. Me encanta cómo refleja la complejidad de su carácter, mostrando tanto su deseo de ser el más fuerte como su amor por su familia. ¡Es un guerrero que siempre me ha inspirado!</h4>
+            </div>
+        </div>
+
+    </section>
+
+
+    {% endblock %}

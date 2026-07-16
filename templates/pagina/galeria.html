@@ -1,0 +1,152 @@
+<!-- extender layout -->
+{% extends 'pagina/layout.html' %}
+<!-- da el nombre a la pestaña de la paginaactual -->
+{% block title %} PAGINA 1 {% endblock %}
+
+{% block contenido %}
+
+    {% include 'pagina/estilos/menu_ppal.html'  %} <!--para el menu-->
+
+    <!-- {% include 'pagina/estilos/pagina_1.html'  %} css de la pagina-->
+    
+    <!-- titulo -->
+    <h1 style="text-align: center; color: white;">GALERIA</h1>
+    
+    <!-- saltos de linea -->
+    <br><br>
+    
+    <!-- PEIMERAS 3 IMAGENES (HORIZONTAL)-->
+    <div class="container">
+        <div class="row mb-4">
+            <div class="col-md-4">
+                <div class="card text-center bg-black text-white border border-warning">
+                    <img src="{{url_for('static',filename='Imagenes/majin_boo1.JPG')}}" class="img-fluid rounded"
+                        alt="Noticia">
+                    <div class="card-body">
+                        <h5 class="card-title">MAJIN BOO</h5>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="col-md-4">
+                <div class="card text-center bg-black text-white border border-warning">
+                    <img src="{{url_for('static',filename='Imagenes/dragonball.JPG')}}" class="img-fluid rounded"
+                        alt="Noticia">
+                    <div class="card-body">
+                        <h5 class="card-title">KID BUU</h5>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="col-md-4">
+                <div class="card text-center bg-black text-white border border-warning">
+                    <img src="{{url_for('static',filename='Imagenes/bills.JPG')}}" class="img-fluid rounded" alt="Noticia">
+                    <div class="card-body">
+                        <h5 class="card-title">BILLS</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+        <div class="row">
+            <!-- Resto de las cartas (vertical) -->
+            <div class="col-md-4 mb-4">
+                <div class="card text-center bg-black text-white border border-warning">
+                    <img src="{{url_for('static',filename='Imagenes/obito.JPG')}}" class="img-fluid rounded" alt="Noticia">
+                    <div class="card-body">
+                        <h5 class="card-title">OBITO</h5>
+                        <a href="{{url_for('DBPersonajes')}}" class="btn btn-outline-warning">Leer más</a>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="col-md-4 mb-4">
+                <div class="card text-center bg-black text-white border border-warning">
+                    <img src="{{url_for('static',filename='Imagenes/madara.JPG')}}" class="img-fluid rounded" alt="Noticia">
+                    <div class="card-body">
+                        <h5 class="card-title">MADARA</h5>
+                        <a href="{{url_for('DBPersonajes')}}" class="btn btn-outline-warning">Leer más</a>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="col-md-4 mb-4">
+                <div class="card text-center bg-black text-white border border-warning">
+                    <img src="{{url_for('static',filename='Imagenes/orochimaru.JPG')}}" class="img-fluid rounded"
+                        alt="Noticia">
+                    <div class="card-body">
+                        <h5 class="card-title">OROCHIMARU</h5>
+                        <a href="{{url_for('DBPersonajes')}}" class="btn btn-outline-warning">Leer más</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+    
+    
+    </div>
+    
+    
+    
+    
+    
+    <div class="reviews-section" style="color: white;">
+    
+        <h1><b>COMENTARIOS</b></h1>
+    
+        <!-- FORMULARIO -->
+        <form>
+            <div class="form-group">
+                <p><label for="formGroupExampleInput">Comentario</label></p>
+                <input type="text" class="form-control" id="formGroupExampleInput"
+                    placeholder="Tu comentario sobre tu anime favorito">
+                <input type="submit" value="Enviar" class="btn-enviar">
+            </div>
+        </form>
+    
+        <br>
+    
+        <div class="review" style="text-align: left;">
+            <h2><b>User165</b></h2>
+            <h4>¡Attack on Titan es simplemente increíble! La trama, los giros y la profundidad de los personajes me dejaron
+                sin aliento. Cada vez que Eren se transforma, siento que estoy en el borde de mi asiento. La animación es
+                espectacular y la banda sonora te atrapa. Definitivamente, es un anime que nunca olvidaré.</h4>
+        </div>
+    
+        <div class="review" style="text-align: left;">
+            <h2><b>User465</b></h2>
+            <h4>¡My Hero Academia es lo mejor! Ver a Deku y sus amigos luchar por convertirse en héroes es tan inspirador.
+                Cada episodio me hace querer ser más fuerte y nunca rendirme. Además, los villanos son tan complejos que es
+                difícil no empatizar con ellos. ¡Es un verdadero ícono del shonen moderno!</h4>
+        </div>
+    
+        <div class="review" style="text-align: left;">
+            <h2><b>User785</b></h2>
+            <h4>¡Naruto es el clásico de todos los tiempos! Desde el primer episodio, me enganché con la historia de un
+                joven ninja que solo quería ser reconocido. Su evolución a lo largo de la serie es asombrosa, y la amistad
+                que forma con Sasuke y Sakura es conmovedora. Siempre tendrá un lugar especial en mi corazón como el primer
+                anime que vi.</h4>
+        </div>
+    
+        <div class="review" style="text-align: left;">
+            <h2><b>User645</b></h2>
+            <h4>Death Note es simplemente espectacular. La batalla mental entre Light y L es un juego de ingenio que me dejó
+                pegado a la pantalla. La atmósfera oscura y la complejidad de los personajes me fascinan. Cada episodio es
+                un verdadero thriller que me hace cuestionar la moralidad. ¡Definitivamente es un anime que todo el mundo
+                debería ver!</h4>
+        </div>
+    
+        <div class="review" style="text-align: left;">
+            <h2><b>User645</b></h2>
+            <h4>¡Demon Slayer es un fenómeno! La animación es impresionante, especialmente las escenas de combate. Ver a
+                Tanjiro luchar contra demonios y proteger a su hermana es tan emotivo. Cada vez que escucho la música de
+                fondo, me transporta a ese mundo lleno de acción y emociones. ¡Es un verdadero símbolo de la nueva
+                generación de animes!</h4>
+        </div>
+    
+    </div>
+    
+    
+    </section>
+
+{% endblock %}
